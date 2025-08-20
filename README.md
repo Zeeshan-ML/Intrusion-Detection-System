@@ -20,10 +20,10 @@ It includes a trained model, dataset, and a web application for predictions.
 
 ## ⚙️ Installation & Setup
 
-1. **Clone the repository** (if applicable):
+1. **Clone the repository**:
    ```bash
-   git clone <repo_url>
-   cd <repo_folder>
+   git clone https://github.com/Zeeshan-ML/Intrusion-Detection-System.git
+   cd Intrusion-Detection-System
    ```
 
 2. **Create and activate a virtual environment** (recommended):
